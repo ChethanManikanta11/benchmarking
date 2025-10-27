@@ -1,0 +1,12 @@
+{
+  "accountNumber": "677276078734",
+ "regionName": "us-west-2",
+ "collectionArn": "arn:aws:aoss:us-west-2:677276078734:collection/t8ve8h1accp4yv9wieck",
+ "collectionId": "t8ve8h1accp4yv9wieck",
+ "vectorIndexName": "ws-index-financebench",
+ "bedrockExecutionRoleArn": "arn:aws:iam::677276078734:role/financebench-flotorch6-bedrock-kb-execution-role-us-west-2",
+ "s3Bucket": "677276078734-us-west-2-financebench-flotorch",
+ "s3_ground_truth_path": "s3://flotorch-benchmarking/ground_truth_data/ground_truth.json",
+ "kbHierarchicalChunk": "ESIR2MSNG4",
+ "kb_type": "FJCX4TG9DK"
+}
